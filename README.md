@@ -1,46 +1,33 @@
 # Product Management & Strategy Portfolio
 
 **Nour Elsayed**  
-Software Engineering Student | Product Management Enthusiast
+Software Engineering Student | Product Management & Strategy
 
-## About This Portfolio
+This portfolio brings together practical case studies and deliverables covering product discovery, business analysis, market research, product strategy, and AI-enabled solutions.
 
-This repository showcases my work in Product Management, Business Strategy, AI-driven Product Discovery, and Business Analysis.
+## Featured work
 
-Through practical business case studies and product strategy projects, I explored how to identify business problems, understand customer needs, evaluate market opportunities, and develop data-informed product recommendations.
-
-## Areas of Focus
-
-- Product Discovery & Strategy
-- Market Sizing & Market Research
-- Root Cause Analysis
-- Customer Segmentation & Persona Development
-- Customer Retention Strategies
-- Business Case Development
-- AI Product Feasibility
-
-## Featured Case Studies
-
-| Project | Focus |
+| Case study | Focus |
 |---|---|
-| AI Logistics Initiative | Market Sizing & Business Strategy |
-| Tadreeb | Root Cause Analysis |
-| Kharta | Customer Retention & Persona Analysis |
-| Daftar | SME E-Invoicing Market Entry |
-| AI-Driven Product Discovery | Product Discovery & Feasibility |
-| AI-Assisted Business Case | Business Case Development |
-| Graduation Project | Final Product Management Project |
+| [SufraTech AI Logistics](01-sufratech-ai-logistics/) | AI logistics initiative, executive pitch, business model |
+| [Ardna Feasibility Study](02-ardna-feasibility/) | AI crop-advice concept and market feasibility |
+| [Tadreeb Root Cause Analysis](03-tadreeb-analysis/) | Retention decline, operational signals, root-cause hypotheses |
+| [Daftar Market Entry](04-daftar-market-entry/) | SME e-invoicing strategy and market-entry planning |
+| [Shifa AI Triage](05-shifa-ai-triage/) | Healthcare intake concept, strategy, and model deliverables |
+| [Sprints Capstone](06-sprints-capstone/) | Product-management capstone deliverables |
+| [Other materials](08-supporting-materials/) | Reusable templates and supporting resources |
 
-## Tools & Approaches
+## Skills demonstrated
 
-Business Analysis · Product Strategy · AI-assisted Research · Market Analysis · Customer Research
+- Product discovery and problem framing
+- Market research and feasibility analysis
+- Root cause analysis and hypothesis development
+- Customer segmentation and business-model design
+- Product strategy and executive communication
+- AI-assisted research and solution exploration
 
-## About Me
+## Notes on interpretation
 
-I am a Software Engineering student interested in the intersection of technology, business, and product development.
+Some materials are educational, simulated, or exploratory case studies rather than evidence of a launched product. Market figures, financial estimates, and regulatory assumptions should be treated as assumptions unless a source is explicitly provided. Healthcare-related concepts are non-diagnostic and require qualified clinical oversight.
 
-I enjoy translating complex problems into structured solutions and exploring how technology can create meaningful business and user value.
-
----
-
-*This portfolio is continuously evolving as I develop my product management and strategic thinking skills.*
+This portfolio is continuously evolving.
