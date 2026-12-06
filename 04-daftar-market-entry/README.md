@@ -1,13 +1,47 @@
-# Daftar SME E-Invoicing Market Entry
+# Daftar: SME E-Invoicing Market Entry
 
-**Focus:** Strategic market-entry planning and product positioning.
+**Case type:** Product strategy and market-entry exercise  
+**Primary artifact:** [Daftar Strategy Memo](daftar_strategy_memo.pdf)
 
-## Included deliverable
+## 1. Executive overview
 
-- [Strategy memo](daftar_strategy_memo.pdf)
+This case explores a strategic pivot toward serving small and medium-sized businesses with an e-invoicing offering. The work considers target-segment selection, product scope, technical requirements, budget constraints, and a phased route to market.
 
-The case explores a strategic pivot toward SME e-invoicing, including product scope, technical considerations, budget framing, and a phased market-entry approach.
+## 2. Strategic question
 
-## Scope note
+How can Daftar enter or expand in the SME e-invoicing segment with a focused product proposition while managing delivery scope, regulatory complexity, and implementation risk?
 
-This is a case-study scenario. Regulatory requirements and implementation timelines must be checked against current official sources before operational use.
+## 3. Product considerations
+
+The scenario identifies several areas that need to be addressed in product and technical planning:
+
+- Business-to-business invoice processing
+- UBL 2.1 compatibility
+- Digital signatures
+- Unified coding and data standards
+- Web-first workflows
+- Role-based access control (RBAC)
+
+These should be treated as requirements to validate against the target market and current official specifications.
+
+## 4. Market-entry approach
+
+A disciplined approach would sequence the work:
+
+1. Validate SME pain points, existing workflows, and willingness to pay.
+2. Confirm the regulatory and integration requirements with authoritative sources.
+3. Define a narrow MVP and prioritize the highest-frequency invoice workflows.
+4. Test the workflow with a small group of design partners.
+5. Measure activation, successful invoice processing, error rates, support burden, and paid conversion before scaling.
+
+## 5. Constraints in the scenario
+
+The case materials frame a budget ceiling of **EGP 5,000,000** and a proposed **three-month** middleware build. These are scenario constraints, not independently verified estimates or delivery commitments.
+
+## 6. Deliverable
+
+- [Daftar Strategy Memo](daftar_strategy_memo.pdf)
+
+## 7. Limitations
+
+Regulatory requirements, timelines, and technical specifications can change. Verify them with current official sources and qualified implementation specialists before making compliance claims or committing to a launch date. The case is a strategy exercise, not evidence of a launched service.
