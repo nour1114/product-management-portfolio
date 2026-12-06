@@ -1,2 +1,0 @@
-PLACEHOLDER - replace this line with the view-access URL to your Notion workspace or Google Drive folder.
-(I cannot create or host a Notion/Drive folder from here.)
