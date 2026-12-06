@@ -33,6 +33,7 @@ The following are proposed measures to validate, not results claimed by this cas
 - [Executive pitch (PDF)](Executive_Pitch_AI_Logistics.pdf)
 - [Executive pitch (DOCX)](Executive_Pitch_AI_Logistics.docx)
 - [Business Model Canvas (PDF)](Business_Model_Canvas.pdf)
+- [Reusable Business Model Canvas template](../08-supporting-materials/business_model_canvas_template.txt)
 
 ## 6. Limitations and next steps
 
