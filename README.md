@@ -3,31 +3,38 @@
 **Nour Elsayed**  
 Software Engineering Student | Product Management & Strategy
 
-This portfolio brings together practical case studies and deliverables covering product discovery, business analysis, market research, product strategy, and AI-enabled solutions.
+A curated collection of product-management case studies, strategy exercises, business analysis, and AI-enabled product explorations.
 
-## Featured work
+## Featured case studies
 
-| Case study | Focus |
-|---|---|
-| [SufraTech AI Logistics](01-sufratech-ai-logistics/) | AI logistics initiative, executive pitch, business model |
-| [Ardna Feasibility Study](02-ardna-feasibility/) | AI crop-advice concept and market feasibility |
-| [Tadreeb Root Cause Analysis](03-tadreeb-analysis/) | Retention decline, operational signals, root-cause hypotheses |
-| [Daftar Market Entry](04-daftar-market-entry/) | SME e-invoicing strategy and market-entry planning |
-| [Shifa AI Triage](05-shifa-ai-triage/) | Healthcare intake concept, strategy, and model deliverables |
-| [Sprints Capstone](06-sprints-capstone/) | Product-management capstone deliverables |
-| [Other materials](08-supporting-materials/) | Reusable templates and supporting resources |
+| Case study | Product / business question | Key outputs |
+|---|---|---|
+| [SufraTech AI Logistics](01-sufratech-ai-logistics/) | How could an AI logistics initiative solve operational problems and create business value? | Executive pitch, Business Model Canvas |
+| [Ardna AI Crop Advice](02-ardna-feasibility/) | Is an AI-enabled crop-advice concept feasible for smallholder farmers? | Feasibility study, market notes |
+| [Tadreeb Retention Analysis](03-tadreeb-analysis/) | What could explain a decline in repeat bookings? | Problem brief, metric analysis, hypotheses |
+| [Daftar SME E-Invoicing](04-daftar-market-entry/) | How should an e-invoicing product approach the SME segment? | Market-entry strategy memo |
+| [Shifa AI Triage](05-shifa-ai-triage/) | How might a non-diagnostic assistant support healthcare intake and routing? | Product strategy, model workbook, project archive |
+| [Sprints Capstone](06-sprints-capstone/) | What product-management methods and deliverables were developed through the capstone? | Capstone deliverables archive |
+
+## Additional resources
+
+- [Supporting materials](08-supporting-materials/) — reusable templates and prompt resources.
+- [Review-needed files](07-review-needed/) — preserved materials whose project association or publication status still needs confirmation.
 
 ## Skills demonstrated
 
-- Product discovery and problem framing
-- Market research and feasibility analysis
-- Root cause analysis and hypothesis development
-- Customer segmentation and business-model design
+- Problem framing and product discovery
+- Market and feasibility research
+- Customer segmentation and value proposition development
+- Root-cause analysis and metric interpretation
+- Business-model design and market-entry planning
 - Product strategy and executive communication
-- AI-assisted research and solution exploration
+- AI-enabled product concept development
 
-## Notes on interpretation
+## How to read this portfolio
 
-Some materials are educational, simulated, or exploratory case studies rather than evidence of a launched product. Market figures, financial estimates, and regulatory assumptions should be treated as assumptions unless a source is explicitly provided. Healthcare-related concepts are non-diagnostic and require qualified clinical oversight.
+Each project folder includes a concise overview, the business or user problem, the analysis approach, key insights, recommendations, deliverables, and limitations where the available evidence allows.
 
-This portfolio is continuously evolving.
+**Evidence note:** Some projects are educational, simulated, or exploratory case studies. Do not interpret scenario inputs, estimates, correlations, or proposed outcomes as verified market facts or measured product impact unless explicitly stated and supported. Healthcare concepts are non-diagnostic and require qualified clinical oversight.
+
+This portfolio is a work in progress.
