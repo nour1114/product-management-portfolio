@@ -1,0 +1,59 @@
+# Business Model Canvas: SufraTech AI Logistics
+
+**Product:** AI routing and fleet management platform for Egyptian F&B businesses
+**Prepared by:** [Your Name], Product Manager
+**For:** Tariq Hassan, VP of Product, and the SufraTech board
+**Date:** [Insert Date]
+
+> **How to use this template:** Fill in all nine blocks with 2-4 short bullet points each so the finished canvas fits on
+> one page (save it as `Business_Model_Canvas.docx`). Replace every `[...]` prompt. Where a block asks for numbers, take
+> them from `sufra_financial_baselines.csv` and keep them consistent with your Executive Pitch.
+
+**One-page layout for the final document** (classic canvas grid):
+
+- Top row, left to right: Key Partners | Key Activities above Key Resources | Value Propositions | Customer Relationships above Channels | Customer Segments
+- Bottom row: Cost Structure (left half) | Revenue Streams (right half)
+
+---
+
+## 1. Key Partners
+[Who must SufraTech work with to deliver the product? Think about cloud and maps/traffic data providers, POS vendors,
+delivery aggregators, payment providers. What does each partner give us?]
+
+## 2. Key Activities
+[What must SufraTech do every day to deliver the value proposition? For example: building and tuning the routing
+algorithm, onboarding and integrating clients, supporting fleets.]
+
+## 3. Key Resources
+[Which assets make the business work? People (engineering, sales, support), technology (routing models, traffic data),
+data from client deliveries.]
+
+## 4. Value Propositions
+**Unique selling proposition (one sentence):** [Why would a restaurant chain pick SufraTech over cheaper delivery
+features or doing nothing? Link it to the real pain points found in the Five Whys: routing inefficiencies and fleet
+management, not delivery price.]
+
+[2-3 bullets with the concrete benefits for the client, e.g. what improves for their drivers, kitchens and customers.]
+
+## 5. Customer Relationships
+[How do we win, keep and grow clients? For example: dedicated onboarding, account management for enterprise chains,
+self-service dashboard, support tiers.]
+
+## 6. Channels
+[How do we reach and sell to clients? For example: B2B account executives, F&B trade shows, POS vendor referrals,
+performance marketing.]
+
+## 7. Customer Segments
+[Who exactly are we serving? Be specific about size and location, e.g. mid-sized chains (3-9 branches), enterprise
+chains (10+ branches), cloud kitchens. Which segment is the beachhead?]
+
+## 8. Cost Structure
+[Main costs, split into:
+- **CAPEX** (one-time investment),
+- **OPEX** (monthly fixed running costs; total from the CSV),
+- **Variable costs** per customer,
+- **Working capital** reserve.]
+
+## 9. Revenue Streams
+[How SufraTech earns money and at what price: subscription tiers, setup fee, add-ons. State the pricing model
+(monthly subscription per client) and which tier drives most of the revenue.]

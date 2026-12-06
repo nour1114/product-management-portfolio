@@ -1,0 +1,8 @@
+item,unit,low_egp,base_egp,high_egp,note
+LLM API cost,per triage session,0.6,1.2,2.5,Depends on model choice and conversation length
+Doctor review of AI triage (sampled),per reviewed session,15,20,30,Clinical safety sampling; share of sessions reviewed is your choice
+Product & engineering team,per month,450000,600000,800000,4-6 people for build and run
+Clinical safety & compliance,per month,60000,90000,150000,"Medical advisor, audits, documentation"
+Cloud & monitoring,per month,25000,40000,70000,"Hosting, logging, evaluation tooling"
+Marketing for launch,one-off,300000,500000,900000,Campaign to existing and new users
+Doctor payout,per consultation,120,140,160,Share paid to the consulting doctor

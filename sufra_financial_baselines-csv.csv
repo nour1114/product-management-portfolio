@@ -1,0 +1,23 @@
+Metric,Value,Unit,Notes
+Monthly_Subscription_Price,5000,EGP per customer per month,Standard tier for mid-sized restaurant chains (3-9 branches). Use as Price in the break-even formula.
+Premium_Subscription_Price,8500,EGP per customer per month,Enterprise tier for chains with 10+ branches
+Fleet_Tracking_Addon_Price,1500,EGP per customer per month,Optional add-on: real-time GPS driver tracking
+Setup_Fee_Per_Customer,2500,EGP one-time per customer,Onboarding and integration fee charged to each new client
+Variable_Cost_Per_Customer,1000,EGP per customer per month,"Per-client cloud compute, routing API calls and SMS alerts. Monthly profit per customer = Price - Variable cost."
+Hardware_Integration_Cost,500,EGP one-time per customer,Cost to connect to the client's existing POS system (covered by the setup fee)
+Customer_Acquisition_Cost,10000,EGP per new customer,Blended CAC: monthly sales salaries + marketing budget divided by about 11 new customers won per month
+Average_Customer_Lifespan_Months,24,months,Expected retention based on competitor churn rates in MENA
+Development_Team_Salaries_Monthly,150000,EGP per month,"Cairo-based engineering team (3 developers, 1 QA)"
+Sales_Team_Salaries_Monthly,80000,EGP per month,Base salary for 2 B2B account executives
+Marketing_Budget_Monthly,30000,EGP per month,Performance marketing and Egyptian F&B trade show sponsorships
+Customer_Support_Cost_Monthly,20000,EGP per month,Tier 1 and Tier 2 support team based in Alexandria
+Office_Rent_Monthly,25000,EGP per month,Co-working space in Maadi or New Cairo
+Server_Hosting_Monthly,15000,EGP per month,"Base AWS hosting (me-south-1, Bahrain) for the AI routing platform, independent of client count"
+Third_Party_API_Maps,8000,EGP per month,Base maps and traffic API plan for Cairo routing
+Fixed_Costs_Monthly,328000,EGP per month,Total monthly fixed OPEX = sum of the 7 monthly cost rows above. Use as Fixed Costs in the break-even formula.
+CAPEX_Equipment_and_Setup,350000,EGP one-time,"CAPEX: developer laptops, test POS terminals, GPS test units and office fit-out"
+Legal_and_Compliance_Setup,40000,EGP one-time,"Commercial registry, software licences and data-protection compliance review"
+Working_Capital_Buffer,200000,EGP,Working capital: cash reserve for late client payments and vendor price hikes
+Market_FnB_Businesses_With_Delivery,30000,businesses,"Illustrative estimate: restaurant brands, cafes and cloud kitchens in Egypt that deliver (own fleet or aggregator). Starting point for TAM."
+Market_Serviceable_Chains_And_Cloud_Kitchens,5000,businesses,"Mid-sized chains (3+ branches) and cloud kitchens in Greater Cairo, Alexandria and the Delta that run their own delivery fleet. Starting point for SAM."
+Target_Customers_24_Months,250,businesses,Sales target for the first 24 months (5% of serviceable businesses). Starting point for SOM.
